@@ -19,18 +19,4 @@ A Notion-inspired event workspace for **Learn. Build. Organize.**
 - Tailwind CSS
 - Lucide React
 
-## Getting started
 
-```bash
-npm install
-npm run dev
-```
-
-Production checks:
-
-```bash
-npm run build
-npm run preview
-```
-
-The local development server runs at `http://127.0.0.1:5173/`.
